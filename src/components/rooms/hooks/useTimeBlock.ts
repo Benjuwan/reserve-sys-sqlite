@@ -20,7 +20,7 @@ export const useTimeBlock = () => {
         const isNextMonth: boolean = useMemo(() => ctrlMultiTimeTable - 7 < 0, [ctrlMultiTimeTable]);
         const isDec: boolean = useMemo(() => thisMonth === 12, [thisMonth]);
 
-        const theYear: number = useMemo(() => isNextMonth && isDec ? thisYear + 1 : thisYear, [isNextMonth, isDec, thisYear]);
+        const theYear: number = useMemo(() => isLastWeek && isNextMonth && isDec ? thisYear + 1 : thisYear, [isLastWeek, isNextMonth, isDec, thisYear]);
         const theMonth: number = useMemo(() => isLastWeek && isNextMonth ?
             (isDec ? 1 : thisMonth + 1) : thisMonth,
             [isLastWeek, isNextMonth, isDec, thisMonth]);
