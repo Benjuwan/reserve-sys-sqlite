@@ -53,30 +53,31 @@
 ---
 
 ## 技術構成
-- @eslint/eslintrc@3.3.7
+- @eslint-react/eslint-plugin@5.30.8
+- @eslint/js@10.0.1
+- @next/eslint-plugin-next@16.5.0
 - @prisma/adapter-better-sqlite3@7.10.1
 - @prisma/client@7.10.1
-- @types/node@26.6.6
+- @types/node@26.6.11
 - @types/react-dom@19.3.0
-- @types/react@19.3.0
+- @types/react@19.3.3
 - @types/uuid@10.0.0
-- @typescript-eslint/eslint-plugin@8.72.1
-- @typescript-eslint/parser@8.72.1
-- eslint-config-next@16.4.3
-- eslint@9.39.5
-- jotai@3.0.1
-- next@16.4.3
+- eslint-plugin-react-hooks@7.1.1
+- eslint@10.16.0
+- globals@17.15.0
+- jotai@3.1.0
+- next@16.5.0
 - prisma@7.10.1
 - react-dom@19.3.1
 - react@19.3.1
+- typescript-eslint@8.74.0
 - typescript@6.0.3
 - uuid@14.0.3
 
 ### overrides 設定について
 - `postcss`: `^8.5.18`
-- `@prisma/config`: `{ "deepmerge-ts": "^8.0.0" }`
+- `@prisma/config`: `{ "effect": "^3.22.1" }`（`@prisma/config@7.10.1` がピン留めする `effect@3.20.0` の ReDoS 脆弱性 GHSA-7589-6fvf-x4pw 解消のため 3.x 系修正版へ上書き適用。親パッケージである `@prisma/config` が `effect@3.22.1` 以降に追従した段階で削除予定）
 - `mysql2`: `^3.24.5`（Prisma CLI 内部の間接依存における脆弱性 GHSA-3f6p-5ww8-9rcr 解消のため適用。親パッケージである Prisma が mysql2 3.24.x 以降に追従した段階で削除予定）
-- `@typescript-eslint/eslint-plugin`, `@typescript-eslint/parser`: `^8.72.1`（`eslint-config-next@16.4.3` 内部の `typescript-eslint` との ERESOLVE 競合を解消し、最新安定版へ統一するために適用。親パッケージが追従した段階で削除予定）
 
 ---
 
