@@ -53,24 +53,24 @@
 ---
 
 ## 技術構成
-- @eslint-react/eslint-plugin@5.30.8
+- @eslint-react/eslint-plugin@5.30.10
 - @eslint/js@10.0.1
-- @next/eslint-plugin-next@16.5.0
+- @next/eslint-plugin-next@16.5.3
 - @prisma/adapter-better-sqlite3@7.10.1
 - @prisma/client@7.10.1
-- @types/node@26.6.11
+- @types/node@26.6.12
 - @types/react-dom@19.3.0
-- @types/react@19.3.3
+- @types/react@19.3.4
 - @types/uuid@10.0.0
 - eslint-plugin-react-hooks@7.1.1
-- eslint@10.16.0
-- globals@17.15.0
-- jotai@3.1.0
-- next@16.5.0
+- eslint@10.17.0
+- globals@17.15.1
+- jotai@3.1.1
+- next@16.5.3
 - prisma@7.10.1
 - react-dom@19.3.1
 - react@19.3.1
-- typescript-eslint@8.74.0
+- typescript-eslint@8.77.0
 - typescript@6.0.3
 - uuid@14.0.3
 
